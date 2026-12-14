@@ -13,9 +13,11 @@ PYPY = sys.implementation.name == "pypy"
 # or later". So that third-party apps can use these values, each constant
 # should remain as long as the oldest supported Django version supports that
 # Python version.
-PY310 = sys.version_info >= (3, 10)
-PY311 = sys.version_info >= (3, 11)
-PY312 = sys.version_info >= (3, 12)
+# Python 3.12 is the minimum supported version, so the constants below it are
+# always True.
+PY310 = True
+PY311 = True
+PY312 = True
 PY313 = sys.version_info >= (3, 13)
 PY314 = sys.version_info >= (3, 14)
 PY315 = sys.version_info >= (3, 15)
